@@ -13,3 +13,6 @@ vite.config.ts.timestamp-*
 /test-results
 /playwright-report
 /playwright/.cache
+
+# Personal Claude skills live in ~/.claude/skills
+.claude/skills/
